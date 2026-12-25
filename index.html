@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ToolifyHub — All the Tools You Need, All in One Place</title>
+  <meta name="description" content="Free online calculators, converters, PDF tools, image utilities, text tools, and BYOK AI assistants. No registration required." />
+  <link rel="canonical" href="https://toolifyhub.example/index.html" />
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <header id="site-header" class="site-header"></header>
+
+  <section class="hero" id="search-section">
+    <div class="container">
+      <div class="badge">Free • No Sign-Up Required • Privacy-First</div>
+      <h1>All the Tools You Need, All in One Place.</h1>
+      <p>Fast browser-based calculators, PDF &amp; image utilities, text transformers, and bring-your-own-key AI assistants built for global teams.</p>
+
+      <div class="search-box">
+        <input type="search" id="toolSearch" placeholder="Search 20 tools: PDF Merger, Age Calculator, AI Email Writer..." autocomplete="off" />
+        <button class="btn btn-primary" type="button" onclick="document.getElementById('toolSearch').focus()">Search</button>
+        <div class="search-results-dropdown" id="searchDropdown"></div>
+      </div>
+
+      <div class="category-pills">
+        <button class="cat-btn active" data-cat="all">All (20)</button>
+        <button class="cat-btn" data-cat="AI Tools">AI Tools</button>
+        <button class="cat-btn" data-cat="PDF Tools">PDF Tools</button>
+        <button class="cat-btn" data-cat="Image Tools">Image Tools</button>
+        <button class="cat-btn" data-cat="Calculators & Converters">Calculators &amp; Converters</button>
+        <button class="cat-btn" data-cat="Text Tools">Text Tools</button>
+      </div>
+
+      <div class="hero-stats">
+        <span>✓ 20 Working Tools</span>
+        <span>✓ Client-Side PDF &amp; Image Processing</span>
+        <span>✓ Zero Exposed API Keys</span>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section class="section" id="popular" data-section-cat="Popular">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Popular Tools</h2><p class="section-sub">Most-used everyday utilities across USA, UK, Canada, Australia, India &amp; UAE.</p></div>
+        </div>
+        <div class="grid" id="popular-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="ai-tools" data-section-cat="AI Tools">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>AI Tools Directory</h2><p class="section-sub">Connect your own Gemini or OpenAI API key in-browser — or use instant offline drafts.</p></div>
+        </div>
+        <div class="grid" id="ai-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="pdf-tools" data-section-cat="PDF Tools">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>PDF Tools</h2><p class="section-sub">Merge, split, and compress PDFs locally using pdf-lib.</p></div>
+        </div>
+        <div class="grid" id="pdf-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="image-tools" data-section-cat="Image Tools">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Image Tools</h2><p class="section-sub">Compress, resize, and generate QR codes directly on your device.</p></div>
+        </div>
+        <div class="grid" id="image-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="calculators" data-section-cat="Calculators & Converters">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Calculators &amp; Converters</h2><p class="section-sub">Age, percentage, multi-currency (USD, EUR, GBP, CAD, AUD, INR, AED), and units.</p></div>
+        </div>
+        <div class="grid" id="calc-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="text-tools" data-section-cat="Text Tools">
+      <div class="container">
+        <div class="section-head">
+          <div><h2>Text Tools</h2><p class="section-sub">Word &amp; character counters, case converters, and cryptographic password generation.</p></div>
+        </div>
+        <div class="grid" id="text-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="./assets/js/catalog.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
